@@ -1,0 +1,13 @@
+# Run with:  --spring.profiles.active=postgres   (start the database first: docker compose up -d)
+# Local development credentials only; they match docker-compose.yml.
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ledgercore
+    username: ledgercore
+    password: ledgercore
+  jpa:
+    hibernate:
+      ddl-auto: update
+  h2:
+    console:
+      enabled: false
